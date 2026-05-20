@@ -1,4 +1,19 @@
-#Arreglo paralelos 
+texto = "Guia semanal numero 8."
+print(f"Texto original: {texto}")
+
+subcadena = texto[5:12]
+print(f"Texto subcadena: {subcadena}")
+
+psicion = texto.find("numero")
+print(f"La palabra numero comienza en el indice: {psicion}")
+
+modificar = texto.replace("8","9")
+print(f"Texto modificado: {modificar} ")
+
+partes = texto.split(" ")
+print(f"Texto dividido en partes: {partes} ")
+
+#Arreglo paralelos
 nombres = ["Cristian","Dayron", "Mauricio" ]
 edades =[25, 20, 30]
 #Creamos una funcion para buscar la edad de un nombre
