@@ -27,3 +27,10 @@ for usuario in usuarios:
 print("----Diccionario completo----")
 for usuario in usuarios:
     print(f"Nombre: {usuario['Nombre']}, Email: {usuario['Email']}, Ciudad: {usuario['Ciudad']}")
+
+## Hecho por dayron
+personas_ordenadas = sorted(usuarios, key=lambda x: x["Nombre"])
+    
+print("Nombres ordenados:")
+for p in personas_ordenadas:
+        print(f"  • {p['Nombre']}")
